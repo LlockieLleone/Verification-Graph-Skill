@@ -1,0 +1,15 @@
+interface:
+  display_name: Verification Graph
+  short_description: "\u7CFB\u7EDF\u5316\u62C6\u89E3\u590D\u6742\u4E8B\u5B9E\u3001\
+    \u68C0\u7D22\u8BC1\u636E\u5E76\u8F93\u51FA\u53EF\u590D\u7528\u9A8C\u8BC1\u7ED3\
+    \u8BBA\u7684\u65B9\u6CD5"
+  default_prompt: "\u4F7F\u7528 $verification-graph \u6838\u9A8C\u8FD9\u6BB5\u5185\
+    \u5BB9\uFF0C\u9010\u9879\u7ED9\u51FA\u8BC1\u636E\u3001\u88C1\u51B3\u548C\u53EF\
+    \u8FDB\u5165\u540E\u7EED\u7814\u7A76\u7684\u4E8B\u5B9E\u3002"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
